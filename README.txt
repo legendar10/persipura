@@ -1,0 +1,1 @@
+Buka index.html bersama data.js. Upload kedua file ke root repository GitHub Pages. Data awal disalin dari laporan chat, belum diverifikasi ulang. Edit data.js untuk menambah pertandingan.
